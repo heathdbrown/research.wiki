@@ -23,13 +23,13 @@ Let's breakdown the three tiers of licensing and the purpose of each.
 
 |DCN Essentials (NX-OS)|DCN Essentials (ACI)|
 |----------------------|--------------------|
-|Enterprise LAN|MultiPOD|
-|NDFC-LAN|ACI Base capabilities|
-|Network Services|PTP|
+|Enterprise LAN(2022) / Routing and switching features (2023)|MultiPOD|
+|NDFC-LAN(2022) / Fabiric management features (2023)|ACI Base capabilities|
+|Network Services (2022) / Fabric services features (2023)|PTP|
 
 I am pretty sure that did not help when you look at the NX-OS side.
 
-- Enterprise LAN
+- Enterprise LAN / Routing and Switching features
    - OSPF
    - BGP
    - IS-IS
@@ -53,6 +53,7 @@ I am pretty sure that did not help when you look at the NX-OS side.
 # Resources:
 - [Cisco NX-OS Licensing Options Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/licensing-options/cisco-nexus-licensing-options-guide.html)
 - [Cisco Data Center Networking Software Subscriptions Suites FAQ](https://www.cisco.com/c/en/us/products/collateral/software/one-data-center-networking-subscription/nb-06-aci-dc-nw-sub-offer-faq-ctp-en.html)
+- [Cisco Nexus 9000 and 3000 Series NX-OS Switch License Navigator](https://www.cisco.com/c/dam/en/us/td/docs/Website/datacenter/license/index.html)
 - [Cisco Live 2022: Introduction to NFDC - BRKDNC-1119](https://www.ciscolive.com/c/dam/r/ciscolive/global-event/docs/2022/pdf/BRKDCN-1119.pdf)
 - [Catena](https://blogs.cisco.com/datacenter/catena)
 - [About the Catena Solution](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/92x/catena/b-cisco-nexus-9000-series-nx-os-catena-configuration-guide-92x/b-cisco-nexus-9000-series-nx-os-catena-configuration-guide-92x_chapter_01.pdf)
