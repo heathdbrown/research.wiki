@@ -1,0 +1,7 @@
+This is my personal research wiki and repository.
+
+At the end of 2023 I am moving my repository to the wiki format to see if that is a better fit.
+
+|Title|Date|
+|-----|----|
+|Cisco Data Center Licensing| 2023-11-04|
