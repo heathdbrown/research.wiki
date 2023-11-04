@@ -24,8 +24,39 @@ Let's breakdown the three tiers of licensing and the purpose of each.
 |DCN Essentials (NX-OS)|DCN Essentials (ACI)|
 |----------------------|--------------------|
 |Enterprise LAN|MultiPOD|
+|NDFC-LAN|ACI Base capabilities|
+|Network Services|PTP|
 
+I am pretty sure that did not help when you look at the NX-OS side.
 
+- Enterprise LAN
+   - OSPF
+   - BGP
+   - IS-IS
+   - PIM
+   - SSM
+   - MSDP
+   - PBR
+   - GRE
+   - EIGRP
+   - VRF
+   - VXLAN
+   - BGP eVPN Control Plane
+- NDFC-LAN (Network Dashboard Fabric Controller)
+- Network Services
+  - Catena
+  - [iCAM](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/104x/configuration/icam/cisco-nexus-9000-series-nx-os-icam-configuration-guide-release-104x.html)
+  - Intelligent Traffic Director
+  - Non-Blocking Multicast
+  - Smart Channel
 
 # Resources:
+- [Cisco NX-OS Licensing Options Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/licensing-options/cisco-nexus-licensing-options-guide.html)
 - [Cisco Data Center Networking Software Subscriptions Suites FAQ](https://www.cisco.com/c/en/us/products/collateral/software/one-data-center-networking-subscription/nb-06-aci-dc-nw-sub-offer-faq-ctp-en.html)
+- [Cisco Live 2022: Introduction to NFDC - BRKDNC-1119](https://www.ciscolive.com/c/dam/r/ciscolive/global-event/docs/2022/pdf/BRKDCN-1119.pdf)
+- [Catena](https://blogs.cisco.com/datacenter/catena)
+- [About the Catena Solution](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/92x/catena/b-cisco-nexus-9000-series-nx-os-catena-configuration-guide-92x/b-cisco-nexus-9000-series-nx-os-catena-configuration-guide-92x_chapter_01.pdf)
+- [Cisco Catena: An All-in-One Service chaining solution](https://video.cisco.com/detail/video/5739547296001)
+- [Cisco iCAM](https://blogs.cisco.com/datacenter/icam)
+- [Cisco iCAM Monitoring](https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-9-3x/#!configuring-icam-monitoring)
+- [Configuring iCAM - Cisco Nexus 3000 and 900 Series NXOS](https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-9-3x/?ref=blog.networkers.fi#!configuring-icam)
