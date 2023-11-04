@@ -1,7 +1,7 @@
 # 2023-11-04
 If you are in the networking field or just in information technology in general, and use any vendor's products, licensing is something we deal with all the time. These are my notes on the topic specifically regarding Cisco Data Center Licensing.
 
-This is based solely on the [resources](#Resources) link at the bottom.
+This is based solely on the [resources](#Resources) linked at the bottom.
 
 First, we need to understand the tiered model that Cisco currently has for its Data Center Software subscriptions.
 
