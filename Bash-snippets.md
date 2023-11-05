@@ -140,3 +140,8 @@ cat <file> | awk '{print $1}'
 ```bash
 tcpdump -tnnr 2016-02-02.pcap | awk -F "." '{print $1"."$2"."$3"."$4}' | sort | uniq -c | sort -nr | head
 ```
+
+- Grep, awk, sed, uniq for returning unique parameters
+```bash
+cat <file> | grep <text> | awk '{print $1}'| sed s/[[0-9]*]//g | uniq
+```
