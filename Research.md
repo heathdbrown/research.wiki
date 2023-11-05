@@ -4,4 +4,5 @@ At the end of 2023 I am moving my repository to the wiki format to see if that i
 
 |Title|Date|
 |-----|----|
+|[Bash Snippets](https://github.com/heathdbrown/research/wiki/Bash-snippets)|2023-11-05|
 |[Cisco Data Center Licensing](https://github.com/heathdbrown/research/wiki/Cisco-Data-Center-Licensing)| 2023-11-04|
