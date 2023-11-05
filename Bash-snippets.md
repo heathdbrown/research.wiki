@@ -135,3 +135,8 @@ cat <file> | awk '{print $1}'
   - iftop -i eth0
   - netstat
   - ss
+
+- tcpdump for top talkers based on source
+```bash
+tcpdump -tnnr 2016-02-02.pcap | awk -F "." '{print $1"."$2"."$3"."$4}' | sort | uniq -c | sort -nr | head
+```
