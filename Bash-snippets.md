@@ -1,3 +1,7 @@
+# Bash resources and commands to help build snippets
+- [shellexplained](https://explainshell.com/)
+- [Talk Python to Me - Ep 392 - Data Science from CLI](https://talkpython.fm/episodes/show/392/data-science-from-the-command-line)
+
 
 - Using ping with `&&` and `||` for an action afterwards based on positive or negative.
 
