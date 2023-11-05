@@ -58,7 +58,7 @@ I am pretty sure that did not help when you look at the NX-OS side.
 - VPN Fabric
    - Inter-AS
    - MPLS Layer 3 VPN Pervasive Load Balancing (PLB)
-- Tenant Routed Multicast
+- [Tenant Routed Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus3600/101x/configuration/vxlan/cisco-nexus-3600-nx-os-vxlan-configuration-guide-101x/m-configuring-trm.pdf)
 - VXLAN EVPN Multi-Site
 - L3 EVPN over segment routing MPLS
 - Fabric Services features (Enhanced PBR (EPBR))
@@ -81,3 +81,5 @@ I am pretty sure that did not help when you look at the NX-OS side.
 - [Non-Blocking Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/102x/IP-Fabric-for-Media/cisco-nexus-9000-series-nx-os-ip-fabric-for-media-solution-guide-release-102x/m-non-blocking-multicast-service-reflection.html)
 - [Configuring Smart-Channel](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/92x/smart_channel/configuration/guide/b-cisco-nexus-9000-nx-os-smart-channel-configuration-guide-92x/b-cisco-nexus-9000-nx-os-smart-channel-configuration-guide-92x_chapter_011.pdf)
 - [Cisco Nexus 9000 Series NX-OS Smart Channel](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/101x/configuration/smart-channel/cisco-nexus-9000-nx-os-smart-channel-configuration-guide-101x/m_overview.html)
+- [Tenant Routed Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus3600/101x/configuration/vxlan/cisco-nexus-3600-nx-os-vxlan-configuration-guide-101x/m-configuring-trm.pdf)
+- [Cisco 9000 Tenant Routed Multicast](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/92x/vxlan-92x/configuration/guide/b-cisco-nexus-9000-series-nx-os-vxlan-configuration-guide-92x/b_Cisco_Nexus_9000_Series_NX-OS_VXLAN_Configuration_Guide_9x_chapter_01001.html)
