@@ -63,16 +63,6 @@ awk '{print $NF}'
 awk '{print $1}'
 ```
 
-- Grep for RFC1918 IP addresses
-```bash
-grep -P "(10.|192.168|172.1[6-9].|172.2[0-9].|172.3[01].).* "
-```
-
-- Grep for IP addresses (invalid|valid)
-```bash
- grep -oE "([0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3})"
-```
-
 - ssh agent functions
 ```bash
 SSH_ENV="$HOME/.ssh/environment"
@@ -144,4 +134,17 @@ tcpdump -tnnr 2016-02-02.pcap | awk -F "." '{print $1"."$2"."$3"."$4}' | sort | 
 - Grep, awk, sed, uniq for returning unique parameters
 ```bash
 cat <file> | grep <text> | awk '{print $1}'| sed s/[[0-9]*]//g | uniq
+```
+
+## Grep Snippets
+Consider using the application [gf](https://github.com/tomnomnom/gf) which takes standard grep patterns and makes it easier to apply and remember them with simple syntax.
+
+- Grep for RFC1918 IP addresses
+```bash
+grep -P "(10.|192.168|172.1[6-9].|172.2[0-9].|172.3[01].).* "
+```
+
+- Grep for IP addresses (invalid|valid)
+```bash
+ grep -oE "([0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3})"
 ```
