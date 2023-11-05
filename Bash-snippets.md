@@ -62,3 +62,14 @@ awk '{print $NF}'
 ```bash
 awk '{print $1}'
 ```
+
+- Grep for RFC1918 IP addresses
+
+```bash
+grep -P "(10.|192.168|172.1[6-9].|172.2[0-9].|172.3[01].).* "
+```
+
+- Grep for IP addresses (invalid|valid)
+```bash
+ grep -oE "([0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3})"
+```
