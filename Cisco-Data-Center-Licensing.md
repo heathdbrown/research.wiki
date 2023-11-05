@@ -59,13 +59,72 @@ I am pretty sure that did not help when you look at the NX-OS side.
    - Inter-AS
    - MPLS Layer 3 VPN Pervasive Load Balancing (PLB)
 - [Tenant Routed Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus3600/101x/configuration/vxlan/cisco-nexus-3600-nx-os-vxlan-configuration-guide-101x/m-configuring-trm.pdf)
-- VXLAN EVPN Multi-Site
+- [VXLAN EVPN Multi-Site](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-739942.html)
 - L3 EVPN over segment routing MPLS
 - Fabric Services features (Enhanced PBR (EPBR))
 - RTP Flow Monitoring (Media Flow Analytics)
 - PTP Monitoring
 - Multicast NAT
- 
+
+Product IDs for Subscription Tier Based Licenses for DCN (ACI+NX-OS) (Cisco Nexus 9000 Fixed Platforms)
+- Essentials Package
+  - 1G Fixed Platforms (GF)
+     - C1E1TN9300GF-3Y
+     - C1E1TN9300GF-5Y
+     - C1E1TN9300GF-7Y
+  - 10G/25G/40G/100G Fixed Platforms (XF)
+     - C1E1TN9300XF-3Y
+     - C1E1TN9300XF-5Y
+     - C1E1TN9300XF-7Y
+  - Cisco Nexus 9364C and 9300-GX Platforms (XF2)
+     - C1E1TN9300XF2-3Y
+     - C1E1TN9300XF2-5Y
+     - C1E1TN9300XF2-7Y
+- Advantage Package
+  - 1G Fixed Platforms (GF)
+     - C1A1TN9300GF-3Y
+     - C1A1TN9300GF-5Y
+     - C1A1TN9300GF-7Y
+  - 10G/25G/40G/100G Fixed Platforms (XF)
+     - C1A1TN9300XF-3Y
+     - C1A1TN9300XF-5Y
+     - C1A1TN9300XF-7Y
+  - Cisco Nexus 9364C and 9300-GX Platforms (XF2)
+     - C1A1TN9300XF2-3Y
+     - C1A1TN9300XF2-5Y
+     - C1A1TN9300XF2-7Y
+- Premier package
+  - 1G Fixed Platforms (GF)
+     - C1P1TN9300GF-3Y
+     - C1P1TN9300GF-5Y
+     - C1P1TN9300GF-7Y
+  - 10G/25G/40G/100G Fixed Platforms (XF)
+     - C1P1TN9300XF-3Y
+     - C1P1TN9300XF-5Y
+     - C1P1TN9300XF-7Y
+  - Cisco Nexus 9364C and 9300-GX Platforms (XF2)
+     - C1P1TN9300XF2-3Y
+     - C1P1TN9300XF2-5Y
+     - C1P1TN9300XF2-7Y
+
+PIDS for Perpetual Tier Based Licenses for DCN (ACI-NX-OS) (Cisco Nexus 9000)
+- Advantage Package
+  - 1G Fixed Platforms (GF)
+    - ACI-AD-GF
+  - 10G/25G/40G/100G Fixed Platforms (XF)
+    - ACI-AD-XF
+  - Cisco Nexus 9364C and 9300-GX Platforms (XF2)
+    - ACI-AD-XF2
+
+PIDS for Perpetual Tier Based Licenses for NX-OS (Cisco Nexus 9000)
+- Advantage Package
+  - 1G Fixed Platforms (GF)
+    - NXOS-AD-GF
+  - 10G/25G/40G/100G Fixed Platforms (XF)
+    - NXOS-AD-XF
+  - Cisco Nexus 9364C and 9300-GX Platforms (XF2)
+    - NXOS-AD-XF2
+
 # Resources:
 - [Cisco NX-OS Licensing Options Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/licensing-options/cisco-nexus-licensing-options-guide.html)
 - [Cisco Data Center Networking Software Subscriptions Suites FAQ](https://www.cisco.com/c/en/us/products/collateral/software/one-data-center-networking-subscription/nb-06-aci-dc-nw-sub-offer-faq-ctp-en.html)
@@ -83,3 +142,5 @@ I am pretty sure that did not help when you look at the NX-OS side.
 - [Cisco Nexus 9000 Series NX-OS Smart Channel](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/101x/configuration/smart-channel/cisco-nexus-9000-nx-os-smart-channel-configuration-guide-101x/m_overview.html)
 - [Tenant Routed Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus3600/101x/configuration/vxlan/cisco-nexus-3600-nx-os-vxlan-configuration-guide-101x/m-configuring-trm.pdf)
 - [Cisco 9000 Tenant Routed Multicast](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/92x/vxlan-92x/configuration/guide/b-cisco-nexus-9000-series-nx-os-vxlan-configuration-guide-92x/b_Cisco_Nexus_9000_Series_NX-OS_VXLAN_Configuration_Guide_9x_chapter_01001.html)
+- [VXLAN EVPN Multi-Site](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-739942.html)
+ - [NextGen DCI with VXLAN EVPN Multi-Site Using VPC](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/whitepaper-c11-742114.html)
