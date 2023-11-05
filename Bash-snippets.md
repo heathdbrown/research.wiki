@@ -93,6 +93,16 @@ else
 fi
 ```
 
+- Create a SSL certificate from a single line in bash for the correct format
+
+```bash
+(
+  echo "-----BEGIN CERTIFICATE-----"; 
+  echo $CERTIFICATE | sed -e "s/.\{67\}/&\n/g"; 
+  echo "-----END CERTIFICATE-----";
+) > certificate.pem
+```
+
 - Flush Single Entry in ARP table
 ```bash
 arp -d <IP>
@@ -140,7 +150,7 @@ tcpdump -tnnr 2016-02-02.pcap | awk -F "." '{print $1"."$2"."$3"."$4}' | sort | 
 cat <file> | grep <text> | awk '{print $1}'| sed s/[[0-9]*]//g | uniq
 ```
 
-## Grep Snippets
+# Grep Snippets
 Consider using the application [gf](https://github.com/tomnomnom/gf) which takes standard grep patterns and makes it easier to apply and remember them with simple syntax.
 
 - Grep for RFC1918 IP addresses
@@ -153,7 +163,7 @@ grep -P "(10.|192.168|172.1[6-9].|172.2[0-9].|172.3[01].).* "
  grep -oE "([0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3})"
 ```
 
-## Wget Snippets
+# Wget Snippets
 - Wget timestamping as per [Lars Appel - wget](http://www.editcorp.com/Personal/Lars_Appel/wget/wget_5.html)
 ```bash
 # downloads files from site with 'last modified' timestamps
