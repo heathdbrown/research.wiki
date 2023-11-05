@@ -58,7 +58,7 @@ sed -i "$ s/.$//" file
 awk '{print $NF}'
 ```
 
-# Print the first awk'd field
+- Print the first awk'd field
 ```bash
 awk '{print $1}'
 ```
