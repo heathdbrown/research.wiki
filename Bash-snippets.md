@@ -98,3 +98,40 @@ else
     start_agent;
 fi
 ```
+
+- Flush Single Entry in ARP table
+```bash
+arp -d <IP>
+```
+
+- Flush Whole ARP Table 
+```bash
+ip -s -s neigh flush all
+```
+
+- Compare two files with sorting without creating a new file and make two column output
+```bash
+diff <(foo) <(bar) -y 
+```
+
+- nmap ping scan only
+```bash
+nmap -sn -PE <target>
+```
+
+- Test Port without nmap or telnet
+```bash
+nc -v -z -w1 <target> <port>
+```
+
+- Print 1st column data
+```bash
+cat <file> | awk '{print $1}'
+```
+
+- Network Tools
+  - nethogs
+  - bmon
+  - iftop -i eth0
+  - netstat
+  - ss
