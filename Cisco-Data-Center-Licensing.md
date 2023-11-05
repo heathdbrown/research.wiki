@@ -47,7 +47,7 @@ I am pretty sure that did not help when you look at the NX-OS side.
   - [Catena](https://blogs.cisco.com/datacenter/catena)
   - [iCAM](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/104x/configuration/icam/cisco-nexus-9000-series-nx-os-icam-configuration-guide-release-104x.html)
   - [Intelligent Traffic Director](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/7-x/itd/configuration/guide/b_Cisco_Nexus_9000_Series_NX-OS_Intelligent_Traffic_Director_Configuration_Guide_7x/b_Cisco_Nexus_9000_Series_NX-OS_Intelligent_Traffic_Director_Configuration_Guide_7x_chapter_010.html)
-  - Non-Blocking Multicast
+  - [Non-Blocking Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/102x/IP-Fabric-for-Media/cisco-nexus-9000-series-nx-os-ip-fabric-for-media-solution-guide-release-102x/m-non-blocking-multicast-service-reflection.html)
   - Smart Channel
 
 # Resources:
@@ -62,3 +62,4 @@ I am pretty sure that did not help when you look at the NX-OS side.
 - [Cisco iCAM Monitoring](https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-9-3x/#!configuring-icam-monitoring)
 - [Configuring iCAM - Cisco Nexus 3000 and 900 Series NXOS](https://developer.cisco.com/docs/cisco-nexus-3000-and-9000-series-nx-api-rest-sdk-user-guide-and-api-reference-release-9-3x/?ref=blog.networkers.fi#!configuring-icam)
 - [Intelligent Traffic Director](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/7-x/itd/configuration/guide/b_Cisco_Nexus_9000_Series_NX-OS_Intelligent_Traffic_Director_Configuration_Guide_7x/b_Cisco_Nexus_9000_Series_NX-OS_Intelligent_Traffic_Director_Configuration_Guide_7x_chapter_010.html)
+- [Non-Blocking Multicast](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/102x/IP-Fabric-for-Media/cisco-nexus-9000-series-nx-os-ip-fabric-for-media-solution-guide-release-102x/m-non-blocking-multicast-service-reflection.html)
