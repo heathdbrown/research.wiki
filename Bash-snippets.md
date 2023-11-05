@@ -152,3 +152,13 @@ grep -P "(10.|192.168|172.1[6-9].|172.2[0-9].|172.3[01].).* "
 ```bash
  grep -oE "([0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3})"
 ```
+
+## Wget Snippets
+- Wget timestamping as per [Lars Appel - wget](http://www.editcorp.com/Personal/Lars_Appel/wget/wget_5.html)
+```bash
+# downloads files from site with 'last modified' timestamps
+wget -S http://www.gnu.ai.mit.edu/
+
+# Reattempt to download later and it checks the last-modified headers against the local last modified dates
+wget -N http://www.gnu.ai.mit.edu/
+```
