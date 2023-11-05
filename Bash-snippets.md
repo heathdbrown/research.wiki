@@ -4,3 +4,61 @@
 ```bash
 ping 1.1.1.1 -c 3 && echo "It's UP" || echo "It's Down"
 ```
+
+- replace first char with " and rewrite file
+```bash
+sed -i 's/^/"/g' file
+```
+
+- replace last char of line with ", and rewrite file
+```bash
+sed -i 's/$/",/g' file
+```
+
+- add line to bottom
+```bash
+sed -i "\$a]" file
+```
+- add line to top of file
+```bash
+sed -i "1 i[" file
+```
+- seq of numbers 
+```bash
+seq 1 58
+```
+
+- for loop with seq
+```bash
+for i in $(1 58); do echo $i; done
+```
+
+- take list of devices with device number and create seperate batches with just devices
+```bash
+for i in $(seq 81 158); do cat all-batches | grep $i$ | awk '{print $1}' | tr [:upper:] [:lower:] > batch$i; done
+```
+
+- run a sequence cp files on success add " to each line then add ", to end of lines then remove the last ',' on the last line then add ] to the last line then add [ to the first line
+
+```bash
+for i in $(seq 81 158); do cp batch$i batch$i-upload && sed -i 's/^/"/g' batch$i-upload && sed -i 's/$/",/g' batch$i-upload && sed -i '$ s/.$//' batch$i-upload && sed -i "\$a]" batch$i-upload && sed -i "1 i[" batch$i-upload; done
+```
+
+- Remove the first character of a file and replace in place
+```bash
+sed -i "1s/^.//" file
+```
+- Remove last character of a file and replace in place
+```bash
+sed -i "$ s/.$//" file
+```
+
+- Print the last awk'd field
+```bash
+awk '{print $NF}'
+```
+
+# Print the first awk'd field
+```bash
+awk '{print $1}'
+```
