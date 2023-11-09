@@ -17,3 +17,6 @@ def main():
 if __name__ == '__main__':
    main()
 ```
+
+# Credentials
+> https://swharden.com/blog/2021-05-15-python-credentials/
