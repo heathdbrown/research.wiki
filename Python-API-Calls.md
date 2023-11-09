@@ -19,4 +19,5 @@ if __name__ == '__main__':
 ```
 
 # Credentials
-> https://swharden.com/blog/2021-05-15-python-credentials/
+- https://swharden.com/blog/2021-05-15-python-credentials/
+- https://janakiev.com/blog/python-credentials-and-configuration/#python-configuration-files
