@@ -18,6 +18,9 @@ if __name__ == '__main__':
    main()
 ```
 
+## Event Hooks
+- https://requests.readthedocs.io/en/latest/user/advanced/#event-hooks
+
 # Credentials
 - https://swharden.com/blog/2021-05-15-python-credentials/
 - https://janakiev.com/blog/python-credentials-and-configuration/#python-configuration-files
