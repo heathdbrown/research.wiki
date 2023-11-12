@@ -29,3 +29,20 @@ def test_to_snake_case(input_string, expected):
 
 ## Mocking Requests
 - https://github.com/getsentry/responses#basics
+
+```python
+# file: tests/test_response_record.py
+import requests
+from responses import _recorder
+
+url = "http://192.168.1.117:8060"
+
+def another():
+    rsp = requests.get(url)
+    rsp = requests.post(url + "/keypress/HOME")
+
+@_recorder.record(file_path="out.yaml")
+def test_recorder():
+    another()
+
+```
