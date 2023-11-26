@@ -1,5 +1,9 @@
 # FRR (FRRouting)
 
+Topology used for lab with FRR.
+
+![image](https://github.com/heathdbrown/research/assets/618460/7861db32-ee2a-4e79-942a-a9a7425e6037)
+
 ## BGP
 
 - Initial setup with the ASN a neighbor and remote-as
