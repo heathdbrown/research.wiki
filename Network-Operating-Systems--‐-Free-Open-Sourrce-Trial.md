@@ -8,3 +8,7 @@ Network Operating Systems - Free/Open Source/Trial
 |Open vSwitch| Open Source|https://www.openvswitch.org/download/|No|
 |Arista vEOS|Free Trial limited license|https://www.arista.com/en/support/software-download|Yes|
 |HuaWei AR1000v|Free Trial|https://support.huawei.com/enterprise/en/routers/ar1000v-pid-21768212/software|Yes|
+|HPE VSR1001|Free Trial|https://h10145.www1.hpe.com/Downloads/DownloadSoftware.aspx?SoftwareReleaseUId=23726&ProductNumber=JG811AAE&lang=en&cc=us&prodSeriesId=5443163&SaidNumber=|Yes|
+|Sophos XG Firewall|Free Trial|https://www.sophos.com/en-us/products/next-gen-firewall/free-trial|Yes|
+|Checkpoint Gaia|Free Trial|https://support.checkpoint.com/results/download/54509|No|
+
