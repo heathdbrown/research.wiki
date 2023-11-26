@@ -4,6 +4,17 @@ Topology used for lab with FRR.
 
 ![image](https://github.com/heathdbrown/research/assets/618460/7861db32-ee2a-4e79-942a-a9a7425e6037)
 
+## Interfaces
+
+```shell
+interface eth0
+ ip address 10.0.1.1/30
+exit
+!
+interface eth2
+ ip address 10.1.1.1/24
+```
+
 ## BGP
 
 - Initial setup with the ASN a neighbor and remote-as
