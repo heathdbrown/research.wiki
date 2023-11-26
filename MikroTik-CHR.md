@@ -26,3 +26,5 @@ add blackhole disabled=no dst-address=10.2.2.0/24
 add as=65200 connect=yes disabled=no input.filter=bgp-in listen=yes local.address=10.0.1.2 .role=ebgp name=default \
     output.filter-chain=bgp-out .network=bgp-networks remote.address=10.0.1.1 .as=65100
 ```
+# Resources
+- https://guy-evans.com/posts/2022-11-13_bgp-ipv4-config-on-mikrotik-routerosv7/
