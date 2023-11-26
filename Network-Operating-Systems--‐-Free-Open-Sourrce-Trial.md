@@ -13,5 +13,6 @@ Network Operating Systems - Free/Open Source/Trial
 |Checkpoint Gaia|Free Trial|https://support.checkpoint.com/results/download/54509|No|
 |Openwrt|Open Source||No|
 |Nokia 7750 SR-OS|Free Trial|https://customer.nokia.com/support/s/product2/7750-sr-service-router/01t41000004gBqeAAE|Yes|
-|Extreme Networks|Free Trial|https://supportdocs.extremenetworks.com/support/documentation/|No
+|Extreme Networks|Free Trial|https://supportdocs.extremenetworks.com/support/documentation/|No|
+|SoNIC|Open Source|https://github.com/sonic-net/SONiC/wiki/SONiC-on-virtual-machine-for-Windows|No|
 
