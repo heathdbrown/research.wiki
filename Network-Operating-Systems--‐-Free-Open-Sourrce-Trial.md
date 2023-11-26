@@ -4,3 +4,4 @@ Network Operating Systems - Free/Open Source/Trial
 |--|----|--------|----------------|
 |FRR|Open Source|https://frrouting.org/release/|No|
 |MikroTik CHR|Free Trial/limited to 1Mbps|https://download.mikrotik.com/routeros/|No|
+|JunOS vSRX| Free Trial|https://www.juniper.net/us/en/dm/download-next-gen-vsrx-firewall-trial.html|Yes|
