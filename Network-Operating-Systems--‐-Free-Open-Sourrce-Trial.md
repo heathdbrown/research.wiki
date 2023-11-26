@@ -11,4 +11,6 @@ Network Operating Systems - Free/Open Source/Trial
 |HPE VSR1001|Free Trial|https://h10145.www1.hpe.com/Downloads/DownloadSoftware.aspx?SoftwareReleaseUId=23726&ProductNumber=JG811AAE&lang=en&cc=us&prodSeriesId=5443163&SaidNumber=|Yes|
 |Sophos XG Firewall|Free Trial|https://www.sophos.com/en-us/products/next-gen-firewall/free-trial|Yes|
 |Checkpoint Gaia|Free Trial|https://support.checkpoint.com/results/download/54509|No|
+|Openwrt|Open Source||No|
+|Nokia 7750 SR-OS|Free Trial|https://customer.nokia.com/support/s/product2/7750-sr-service-router/01t41000004gBqeAAE|Yes|
 
