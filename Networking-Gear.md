@@ -6,6 +6,7 @@ Things I carry or are interested in carrying in my bag for onsite networking.
 - cisco rollover serial cable
 - selectable crossover,roll-over,straight through, t1, serial adapter
 - [Airconsole](https://www.get-console.com/shop/en/27-airconsole)
+- Bluetronium
 
 # USB Drives
 - 4 x 64GB drives
@@ -13,3 +14,6 @@ Things I carry or are interested in carrying in my bag for onsite networking.
 
 # Power
 - Rechargable solar USB phone charger
+
+# Resources
+- https://www.reddit.com/r/networking/comments/igfb4n/wirelessbluetooth_console_cable/
