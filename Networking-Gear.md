@@ -18,3 +18,4 @@ Things I carry or are interested in carrying in my bag for onsite networking.
 # Resources
 - https://www.reddit.com/r/networking/comments/igfb4n/wirelessbluetooth_console_cable/
 - https://github.com/Pack3tL0ss/ConsolePi
+- https://www.wlanpi.com/applications
