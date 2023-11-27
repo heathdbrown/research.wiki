@@ -5,7 +5,7 @@ Things I carry or are interested in carrying in my bag for onsite networking.
 - dynex ux-ubdb9 serial to usb adapter
 - cisco rollover serial cable
 - selectable crossover,roll-over,straight through, t1, serial adapter
-- Airconsole
+- [Airconsole](https://www.get-console.com/shop/en/27-airconsole)
 
 # USB Drives
 - 4 x 64GB drives
