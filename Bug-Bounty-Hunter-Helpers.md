@@ -1,10 +1,22 @@
+- Use ntfy.sh to send notifications to yourself on your phone NTFY and create a bash function that does a curl and posts a message.
+
+```shell
+function ntfy(){
+	curl -d "$1$" https://ntfy.sh/<key>
+}
+```
+
+- Grab subdomains, check them, crawl them, curl them, create wordlist
+```shell
+subfinder -silent -d domain | anew subdomains.txt | httpx -silent | anew urls.txt | hakrawler | anew endpoints.txt | while read url; do curl $url --insecure | haklistgen | anew wordlist.txt && ntfy "subdomain complete" || ntfy "subdomain error"; done
+```
 - gau to pull urls
 ```shell
-echo "domain.com" | gau --blacklist --blacklist jpg,jpeg,gif,css,tif,tiff,png,ttf,woff,woff2,ico,pdf,svg,txt,js | grep '=' | qsreplace -a | anew gau-urls.txt
+echo "domain.com" | gau --blacklist --blacklist jpg,jpeg,gif,css,tif,tiff,png,ttf,woff,woff2,ico,pdf,svg,txt,js | grep '=' | qsreplace -a | anew gau-urls.txt && ntfy "gau complete" || ntfy "gau error"
 ```
 - Use ffuf to check for urls
 ```shell
-ffuf -u 'FUZZ' -w gau-urls.txt -rate 100
+ffuf -u 'FUZZ' -w gau-urls.txt -rate 100 && ntfy "ffuf complete" || ntfy "ffuf error"
 ```
 
 # Resources
