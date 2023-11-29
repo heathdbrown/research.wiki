@@ -18,6 +18,11 @@ echo "domain.com" | gau --blacklist --blacklist jpg,jpeg,gif,css,tif,tiff,png,tt
 ```shell
 ffuf -u 'FUZZ' -w gau-urls.txt -rate 100 && ntfy "ffuf complete" || ntfy "ffuf error"
 ```
+- nmap  scans
+```shell
+mkdir -p scans                                                                         
+sudo nmap -A -sC -p- -iL subdomains.txt -oA scans/nmap-initial && ntfy "nmap complete" || ntfy "nmap error" 
+```
 
 # Resources
 - https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters
