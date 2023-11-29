@@ -2,7 +2,7 @@
 
 ```shell
 function ntfy(){
-	curl -d "$1$" https://ntfy.sh/<key>
+	curl -d "$1" https://ntfy.sh/<key>
 }
 ```
 
