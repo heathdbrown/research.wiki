@@ -9,12 +9,14 @@ function ntfy(){
 - Grab subdomains, check them, crawl them, curl them, create wordlist
 ```shell
 function hakwordlist(){
-    subfinder -silent -d $1 | anew subdomains.txt | httpx -silent | anew urls.txt | hakrawler | anew endpoints.txt | while read url; do curl $url --insecure | haklistgen | anew wordlist.txt && ntfy "subdomain complete" || ntfy "subdomain error"; done
+    subfinder -silent -d $1 | anew subdomains.txt | httpx -nf -silent | anew urls.txt | hakrawler | anew endpoints.txt | while read url; do curl $url --insecure | haklistgen | anew wordlist.txt && ntfy "subdomain complete" || ntfy "subdomain error"; done
 }
 ```
 - gau to pull urls
 ```shell
-echo "domain.com" | gau --blacklist --blacklist jpg,jpeg,gif,css,tif,tiff,png,ttf,woff,woff2,ico,pdf,svg,txt,js | grep '=' | qsreplace -a | anew gau-urls.txt && ntfy "gau complete" || ntfy "gau error"
+function fuffygau(){
+  echo $1 | gau --blacklist --blacklist jpg,jpeg,gif,css,tif,tiff,png,ttf,woff,woff2,ico,pdf,svg,txt,js | grep '=' | qsreplace -a | anew gau-$1-urls.txt | httpx -nf -silent | anew gau-$1-probed-urls.txt && ntfy "gau complete" || ntfy "gau error"
+}
 ```
 - Use ffuf to check for urls
 ```shell
