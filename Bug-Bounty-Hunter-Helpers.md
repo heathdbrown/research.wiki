@@ -8,7 +8,9 @@ function ntfy(){
 
 - Grab subdomains, check them, crawl them, curl them, create wordlist
 ```shell
-subfinder -silent -d domain | anew subdomains.txt | httpx -silent | anew urls.txt | hakrawler | anew endpoints.txt | while read url; do curl $url --insecure | haklistgen | anew wordlist.txt && ntfy "subdomain complete" || ntfy "subdomain error"; done
+function hakwordlist(){
+    subfinder -silent -d $1 | anew subdomains.txt | httpx -silent | anew urls.txt | hakrawler | anew endpoints.txt | while read url; do curl $url --insecure | haklistgen | anew wordlist.txt && ntfy "subdomain complete" || ntfy "subdomain error"; done
+}
 ```
 - gau to pull urls
 ```shell
