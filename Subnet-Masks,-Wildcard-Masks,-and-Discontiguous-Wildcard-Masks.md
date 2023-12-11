@@ -50,3 +50,4 @@ interface vlan 200
 - https://packetlife.net/blog/2008/sep/11/mask-comparison-subnet-versus-wildcard/
 - [Cisco NX-OS Configuraiton Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/9-x/unicast/configuration/guide/l3_cli_nxos/l3_route.pdf)
 - https://www.arista.com/en/um-eos/eos-ipv4#xx1097818
+- [Boson Calculator](https://calculator.boson.com/wildcard)
