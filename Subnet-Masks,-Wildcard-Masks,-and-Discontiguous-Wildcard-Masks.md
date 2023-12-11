@@ -44,6 +44,7 @@ interface vlan 200
 
 
 # Resources
+- https://en.wikipedia.org/wiki/Wildcard_mask
 - https://routerjockey.com/using-discontiguous-wildcard-masks-in-acls/
 - https://www.practicalnetworking.net/stand-alone/discontiguous-wildcard-masks/
 - https://packetlife.net/blog/2008/sep/11/mask-comparison-subnet-versus-wildcard/
