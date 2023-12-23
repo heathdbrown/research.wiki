@@ -65,7 +65,10 @@ Tree Traversal
 - Breadth-First Search (BFS)
 
 ##### Binary Search Tree
-
+- ordered or sorted binary trees
+- keeps values sorted order
+- Binary Search Node is larger than value of the offspring of its left child
+- Binary Search Node is smaller than value of the offspring of its right child 
 
 ### Graphs
 
