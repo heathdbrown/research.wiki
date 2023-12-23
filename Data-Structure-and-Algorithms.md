@@ -60,6 +60,10 @@ class BinaryTree:
             self.right_child = new_node
 ```
 
+Tree Traversal
+- Depth-First Search (DFS)
+- Breadth-First Search (BFS)
+
 ### Graphs
 
 # Algorithms
