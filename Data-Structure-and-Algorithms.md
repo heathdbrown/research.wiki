@@ -94,6 +94,16 @@ Tree Traversal
             self.right_child.in_order()
   ```
 - post-order
+  ```python
+    def post_order(self):
+        if self.left_child:
+            self.left_child.post_order()
+
+        if self.right_child:
+            self.right_child.post_order()
+
+        print(self.value)
+  ```
 ## Breadth-First Search (BFS)
 # Resources
 - [Google - DSA](https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/)
