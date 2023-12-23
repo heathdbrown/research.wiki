@@ -10,7 +10,7 @@
 
 ### Queues
 
-## Non-linear
+## Non-Linear
 
 ### Trees
 - Trees are collection of Nodes 
