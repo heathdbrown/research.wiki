@@ -105,6 +105,27 @@ Tree Traversal
         print(self.value)
   ```
 ## Breadth-First Search (BFS)
+- Used in tree traversal
+- traverses the tree level by level and depth by depth
+
+Code:
+
+```python
+def bfs(self):
+    queue = Queue()
+    queue.put(self)
+
+    while not queue.empty():
+        current_node = queue.get()
+        print(current_node.value)
+
+        if current_node.left_child:
+            queue.put(current_node.left_child)
+
+        if current_node.right_child:
+            queue.put(current_node.right_child)
+```
+
 # Resources
 - [Google - DSA](https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/)
 - [Illinois - DSA](http://jeffe.cs.illinois.edu/teaching/algorithms/)
