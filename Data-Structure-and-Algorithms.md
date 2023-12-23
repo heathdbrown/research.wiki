@@ -64,6 +64,9 @@ Tree Traversal
 - Depth-First Search (DFS)
 - Breadth-First Search (BFS)
 
+##### Binary Search Tree
+
+
 ### Graphs
 
 # Algorithms
@@ -132,4 +135,5 @@ def bfs(self):
 - [CrazyProgrammer - Trees](https://www.thecrazyprogrammer.com/2019/09/types-of-trees-in-data-structure.html)
 - [Trees - FreeCodeCamp](https://www.freecodecamp.org/news/all-you-need-to-know-about-tree-data-structures-bceacb85490c/)
 - [binary tree - WikiPedia](https://en.wikipedia.org/wiki/Binary_tree)
+- [binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree)
 
