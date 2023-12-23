@@ -1,4 +1,20 @@
 # Data Structures
+## Linear
+### Arrays
+
+### Hash Tables
+
+### Linked Lists
+
+### Stacks
+
+### Queues
+
+## non-linear
+
+### Trees
+
+### Graphs
 
 # Algorithms
 
