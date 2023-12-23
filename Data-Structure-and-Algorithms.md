@@ -67,7 +67,34 @@ Tree Traversal
 ### Graphs
 
 # Algorithms
+## Depth-First Search (DFS)
+- used in tree traversal
+- requires going down to each leaf node before backtracking
+### DFS Types
+- pre-order
+  ```python
+    def pre_order(self):
+        print(self.value)
 
+        if self.left_child:
+            self.left_child.pre_order()
+
+        if self.right_child:
+            self.right_child.pre_order()
+  ```
+- in-order
+  ```python
+    def in_order(self):
+        if self.left_child:
+            self.left_child.in_order()
+
+        print(self.value)
+
+        if self.right_child:
+            self.right_child.in_order()
+  ```
+- post-order
+## Breadth-First Search (BFS)
 # Resources
 - [Google - DSA](https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/)
 - [Illinois - DSA](http://jeffe.cs.illinois.edu/teaching/algorithms/)
