@@ -71,6 +71,11 @@ class LinkedList:
                 # break
 
             pass
+	def print(self):
+            current = self.head
+            while current:
+                print(current.value)
+                current = current.next
 ```
 
 ### Stacks
