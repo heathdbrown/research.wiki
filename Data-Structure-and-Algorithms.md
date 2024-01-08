@@ -214,4 +214,5 @@ def bfs(self):
 - [binary tree - WikiPedia](https://en.wikipedia.org/wiki/Binary_tree)
 - [binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree)
 - [A* Example by The Coding Train, Jan 16,2017](https://www.youtube.com/watch?v=aKYlikFAV4k)
+- [Linked Lists in Python by FreeCodeCamp](https://www.freecodecamp.org/news/introduction-to-linked-lists-in-python/)
 
