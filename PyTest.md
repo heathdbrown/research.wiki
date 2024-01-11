@@ -1,3 +1,15 @@
+## 
+
+## Class Based Test Cases
+
+## Pytest fixtures
+
+## Pytest mark
+
+- pytest.mark.slow
+- pytest.mark.xfail(reason="Reason why this will fail)
+- pytest.mark.skip(reason="Reason this is skipped")
+
 ## Parametrized test cases
 - Use the `@pytest.mark.parametrize()` decorator
 ```python
@@ -46,3 +58,21 @@ def test_recorder():
     another()
 
 ```
+
+## Mock Patch
+
+```python
+import pytest
+import source.service.get_user_from_db
+import unittest.mock as mock
+
+@mock.patch("source.service.get_user_from_db")
+def test_get_user_from_db(mock_get_user_from_db):
+    mock_get_user_from_db.return_value = "Mocked Alice"
+    user_name = service.get_user_from_db(1)
+
+    assert user_name == "Mocked Alice"
+```
+
+# Resources
+- [FreeCodeCamp Pytest](https://www.youtube.com/watch?v=cHYq1MRoyI0)
