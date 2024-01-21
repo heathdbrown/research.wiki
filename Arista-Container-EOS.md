@@ -1,4 +1,4 @@
-# Start containers
+# Arista Lab using Docker Compose file
 ```yaml
 services:
   ansible:
