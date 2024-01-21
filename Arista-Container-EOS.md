@@ -60,11 +60,18 @@ networks:
 
 ```
 
-# attach to cli of containers
+# Attach to cli of containers using just Docker
 
 ```shell
 docker exec -it ansible-networking-ceos1-1 Cli
 docker exec -it ansible-networking-ceos2-1 Cli
+```
+
+# Attach to cli of containers using docker compose
+
+```shell
+docker compose exec -it ceos1 Cli
+docker compose exec -it ceos2 Cli
 ```
 
 # references
