@@ -1,3 +1,8 @@
+# Overview
+
+- Download the [cEOS-lab image](https://downloads.arista.com/cEOS-lab/EOS-4.31.1F/cEOS64-lab-4.31.1F.tar.xz) from Arista.com (you will need a valid account)
+- Import the image into docker manually `docker import cEOS64-lab-4.31.1F.tar.xz ceosimage:4.31.1F`
+
 # Arista Lab using Docker Compose file
 ```yaml
 services:
@@ -79,3 +84,4 @@ docker compose exec -it ceos2 Cli
 - https://arista.my.site.com/AristaCommunity/s/article/ceos-lab-topo
 - https://containerlab.dev/manual/kinds/ceos/#__tabbed_1_1
 - https://github.com/docker/compose/issues/123
+- https://arista.my.site.com/AristaCommunity/s/article/arista-eos-hardening-guide
