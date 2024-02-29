@@ -1,0 +1,22 @@
+# Cli Apps
+- (Cobra, Viper, Struts)[https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go]
+- (Golang Ultimate Config for golang apps)[https://benchkram.de/blog/dev/ultimate-config-for-golang-apps]
+
+```bash
+go run main.go
+
+go build main.go
+```
+
+```bash
+mkdir <too>
+go mod init github.com/<user>/<tool>
+cobra-cli init
+cobra-cli add <subcommand>
+cobra-cli add <subcommand> -p <parentsubcommand>
+```
+
+#References
+- https://gobyexample.com/
+- https://go.dev/doc/devel/release
+- https://snyk.io/advisor/packages/golang/popular
