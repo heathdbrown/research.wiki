@@ -1,6 +1,6 @@
 # Cli Apps
-- (Cobra, Viper, Struts)[https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go]
-- (Golang Ultimate Config for golang apps)[https://benchkram.de/blog/dev/ultimate-config-for-golang-apps]
+- [Cobra, Viper, Structs](https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go)
+- [Golang Ultimate Config for golang apps](https://benchkram.de/blog/dev/ultimate-config-for-golang-apps)
 
 ```bash
 go run main.go
