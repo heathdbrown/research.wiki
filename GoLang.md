@@ -19,7 +19,7 @@ cobra-cli add <subcommand> -p <parentsubcommand>
 # Tools
 - [Json to Go Structs](https://mholt.github.io/json-to-go/)
 
-#References
+# References
 - https://gobyexample.com/
 - https://go.dev/doc/devel/release
 - https://snyk.io/advisor/packages/golang/popular
