@@ -16,6 +16,9 @@ cobra-cli add <subcommand>
 cobra-cli add <subcommand> -p <parentsubcommand>
 ```
 
+# Tools
+- [Json to Go Structs](https://mholt.github.io/json-to-go/)
+
 #References
 - https://gobyexample.com/
 - https://go.dev/doc/devel/release
