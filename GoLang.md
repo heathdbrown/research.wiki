@@ -19,6 +19,25 @@ cobra-cli add <subcommand> -p <parentsubcommand>
 # Tools
 - [Json to Go Structs](https://mholt.github.io/json-to-go/)
 
+```go
+	var u User = User{
+		Name:                 "Bob",
+		Email:                "bob@testemail.local",
+		LoginAccountGroup:    LoginAccountGroup{Aid: 12345},
+		AccountGroupRoles:    []AccountGroupRoles{AccountGroupRoles{
+			AccountGroup: AccountGroup{
+				Aid: 0,
+			},
+			Roles:        []Roles{Roles{
+				RoleID: 0,
+			}},
+		}},
+		AllAccountGroupRoles: []AllAccountGroupRoles{AllAccountGroupRoles{
+			RoleID: 0,
+		}},
+	}
+```
+
 # References
 - https://gobyexample.com/
 - https://go.dev/doc/devel/release
