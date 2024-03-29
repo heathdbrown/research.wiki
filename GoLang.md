@@ -81,3 +81,4 @@ textPtr: test, metricPtr: chars, uniquePtr: false
 - https://gobyexample.com/
 - https://go.dev/doc/devel/release
 - https://snyk.io/advisor/packages/golang/popular
+- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests)
