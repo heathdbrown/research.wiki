@@ -82,3 +82,4 @@ textPtr: test, metricPtr: chars, uniquePtr: false
 - https://go.dev/doc/devel/release
 - https://snyk.io/advisor/packages/golang/popular
 - [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests)
+- [GoLang CLI API Wrapper](http://blog.hellonico.info/posts/golang/jquants/#using-the-library-from-an-external-program)
