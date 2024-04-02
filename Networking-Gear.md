@@ -16,6 +16,7 @@ Things I carry or are interested in carrying in my bag for onsite networking.
 - Rechargable solar USB phone charger
 
 # Cable Organizing
+- https://www.amazon.com/gp/product/B07DRPYF3W?ie=UTF8&th=1&linkCode=sl1&tag=tcihawaii-20&linkId=16e32d73e958c1310c697653f4ccfab3&language=en_US&ref_=as_li_ss_tl
 - https://cdn.cableorganizer.com/old-images/neat-patch/Cabling_Guide2.pdf
 
 # Resources
