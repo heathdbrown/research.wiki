@@ -15,6 +15,9 @@ Things I carry or are interested in carrying in my bag for onsite networking.
 # Power
 - Rechargable solar USB phone charger
 
+# Cable Organizing
+- https://cdn.cableorganizer.com/old-images/neat-patch/Cabling_Guide2.pdf
+
 # Resources
 - https://www.reddit.com/r/networking/comments/igfb4n/wirelessbluetooth_console_cable/
 - https://github.com/Pack3tL0ss/ConsolePi
