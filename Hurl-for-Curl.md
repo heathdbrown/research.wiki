@@ -1,9 +1,9 @@
 # Example
-‘’’console
+'''console
 hurl test.hurl 
 
 hurl test.hurl —-test
-‘’’
+'''
 
 # example file
 
