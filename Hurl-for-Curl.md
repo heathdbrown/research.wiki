@@ -7,7 +7,8 @@ hurl test.hurl —-test
 
 # example file
 
-‘’’test.hurl
+‘’’
+#test.hurl
 GET http://httpbin.org
 HTTP 200
 
