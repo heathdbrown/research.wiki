@@ -92,3 +92,4 @@ textPtr: test, metricPtr: chars, uniquePtr: false
 - [Youtube Blueprint example](https://github.com/Melkeydev/go-blueprint/tree/main)
 - [Go Articles](https://go.dev/doc/articles/wiki/)
 - [Gophercises](https://gophercises.com/)
+- [Gophercises Github](https://github.com/gophercises)
