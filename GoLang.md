@@ -91,3 +91,4 @@ textPtr: test, metricPtr: chars, uniquePtr: false
 - [Youtube Cobra Example from SkunkWorks](https://github.com/cloud-native-skunkworks/toolbox-cli-example/blob/main/cmd/net/ping.go)
 - [Youtube Blueprint example](https://github.com/Melkeydev/go-blueprint/tree/main)
 - [Go Articles](https://go.dev/doc/articles/wiki/)
+- [Gophercises](https://gophercises.com/)
