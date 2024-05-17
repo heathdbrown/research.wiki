@@ -288,4 +288,7 @@ def bfs(self):
 - [A* Example by The Coding Train, Jan 16,2017](https://www.youtube.com/watch?v=aKYlikFAV4k)
 - [Linked Lists in Python by FreeCodeCamp](https://www.freecodecamp.org/news/introduction-to-linked-lists-in-python/)
 - [Structure and Ineterpretation of Computer Programs](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html)
-
+- [Grokking Algorithms by Aditya Bhargava](https://www.goodreads.com/book/show/22847284-grokking-algorithms-an-illustrated-guide-for-programmers-and-other-curio)
+- [Introduction to Algorithms by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest](https://www.goodreads.com/book/show/6752187-introduction-to-algorithms)
+- [The Algorithm Design Manual by Steven Skiena](https://www.goodreads.com/book/show/425208.The_Algorithm_Design_Manual)
+- [Reddit List of Algo books](https://www.reddit.com/r/algorithms/comments/i8qb3k/good_books_learning_about_algorithms_from_very/)
