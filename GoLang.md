@@ -93,3 +93,5 @@ textPtr: test, metricPtr: chars, uniquePtr: false
 - [Go Articles](https://go.dev/doc/articles/wiki/)
 - [Gophercises](https://gophercises.com/)
 - [Gophercises Github](https://github.com/gophercises)
+- [Grafana Web Services Overview](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/)
+- [Awesome Go list of Go libraries](https://github.com/avelino/awesome-go)
