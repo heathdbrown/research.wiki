@@ -30,11 +30,49 @@ GET http://httpbin.org
 HTTP 200
 ```
 
-### Authentication
+### Authentication with headers
 >adds in authentication via HTTP headers
 ```bash
 #test-auth.hurl
 GET http://httpbing.org
+X-HTTP-API-USER: user
+X-HTTP-API-TOKEN: token
+```
+
+### Basic auth
+```bash
+GET http://httpbing.org
+[BasicAuth]
+bob: secret
+```
+### Using variables for sensitive items
+
+```bash
+hurl ./ --variable user=user token=token
+hurl ./ --variables-file hurl.env
+
+export HURL_user=user
+export HURL_token=token
+```
+
+```bash
+#hurl.evn
+user=user
+token=token
+```
+
+```bash
+#test-auth.hurl
+GET http://httpbing.org
+X-HTTP-API-USER: {{user}}
+X-HTTP-API-TOKEN: {{token}}
+```
+
+```bash
+GET http://httpbing.org
+[BasicAuth]
+{{user}}: {{secret}}
+```
 ```
  
 # Resources
