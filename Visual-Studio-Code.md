@@ -60,3 +60,13 @@ Extension
 - Ruff
 - WSL
 
+## DevOps Profile Extensions
+- Ansible
+- VSCode snippets for Ansible
+- DotEnv
+- Docker
+- Hashicorp Terraform
+- Aws Toolkit
+- AWS CloudFormation Snippets
+- Shell-format
+- Sort Lines
