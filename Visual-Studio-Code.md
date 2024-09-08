@@ -72,3 +72,7 @@ Extension
 - Sort Lines
 
 ## Network Profile Extensions
+- Cisco IOS syntax
+- Excel Viewer
+- The F5 Extension
+- HAR viewer
