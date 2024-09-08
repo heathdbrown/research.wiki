@@ -4,7 +4,7 @@ Yes, you can do synchrionization with settings and extensions and save json sett
 This is my quick list of items to setup on a new installation as I have multiple machines that never stay in sync.
 
 ## Profiles
-- Default
+- [Default](#Default Profile Extensions)
 - Python
 - Go
 - DevOps
