@@ -5,8 +5,8 @@ This is my quick list of items to setup on a new installation as I have multiple
 
 ## Profiles
 - [Default](#Default-Profile-Extensions)
-- [Python](Python-Profile-Extensions)
-- [Go](Go-Profile-Extensions)
+- [Python](#Python-Profile-Extensions)
+- [Go](#Go-Profile-Extensions)
 - DevOps
 - Network
 
