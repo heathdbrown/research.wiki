@@ -7,8 +7,8 @@ This is my quick list of items to setup on a new installation as I have multiple
 - [Default](#Default-Profile-Extensions)
 - [Python](#Python-Profile-Extensions)
 - [Go](#Go-Profile-Extensions)
-- DevOps
-- Network
+- [DevOps](#DevOps-Profile-Extensions)
+- [Network](#Network-Profile-Extensions)
 
 ## Default Profile Extensions
 - Remote Development
@@ -70,3 +70,5 @@ Extension
 - AWS CloudFormation Snippets
 - Shell-format
 - Sort Lines
+
+## Network Profile Extensions
