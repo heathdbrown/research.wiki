@@ -40,6 +40,38 @@ git worktree list
 /home/seth/code/hotfix     09e585d [master]
 ```
 
+## Configuration
+```
+#.gitmessage.txt
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optonal footer(s)]
+ref: https://www.conventionalcommits.org/en/v1.0.0/#specification
+[Ticket: X]
+
+Example:
+
+fix: prevent racing of requests
+
+Introduce a request id and a reference to latest request. Dismiss
+incoming responses other than from latest request.
+
+Remove timeouts which were used to mitigate the racing issue but are
+obsolete now.
+
+Reviewed-by: Z
+Refs: #123
+```
+
+```bash
+git config --global user.name "FirstName LastName"
+git config --global user.email email@dot.com
+git config --global core.editor vim
+git config --global commit.template ~/.gitmessage.txt
+```
+
 References
 - [So You Think You Know Git - FOSDEM 2024 Scott Chacon](https://www.youtube.com/watch?v=aolI_Rz0ZqY)
 - [Git Worktree - OpenSource.com](https://opensource.com/article/21/4/git-worktree#:~:text=A%20Git%20worktree%20is%20a,and%20on%20a%20different%20branch.)
