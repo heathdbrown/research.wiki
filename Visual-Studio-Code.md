@@ -29,6 +29,7 @@ Extension
 - Go
 - Go Outliner
 - Go Test Explorer
+- Paste Json as Code
 - Remote Development
   - WSL
   - Dev Containers
