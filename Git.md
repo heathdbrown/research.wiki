@@ -9,6 +9,13 @@ sudo apt update
 sudo apt install git
 ```
 
+## Git Credential Manager
+
+```bash
+
+git-credential-manager github login
+```
+
 ## Git worktree
 
 ```console
