@@ -4,6 +4,8 @@
 * [CLI with Standard library](#CLI-with-Standard-library)
 * [Cli with FlagSets command-line subcommands](#Cli-with-FlagSets-command-line-subcommands)
 * [Logging](#Logging)
+  * [Standard Library slog](#Standard-Library-slog)
+  * [Manual Log Prefixes](#Manual-Log-Prefixes)
 
 # Cli Apps
 - [Cobra, Viper, Structs](https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go)
@@ -131,7 +133,29 @@ Usage of bar:
 ```
 # Logging
 - https://www.delftstack.com/howto/go/golang-log-levels/#:~:text=go%20get%20%22github.com/Sirupsen/logrus%22.%20Logrus%20provides%20the%20seven%20log%20levels,%20which
+- https://stackoverflow.com/questions/16895651/how-to-implement-level-based-logging-in-golang
 
+## Standard Library slog
+
+```go
+package main
+
+import "log/slog"
+
+func main() {
+    slog.Info("hello")
+    slog.Warn("hello")
+    slog.Error("hello")
+}
+```
+
+```bash
+2023/08/09 20:05:49 INFO hello
+2023/08/09 20:05:49 WARN hello
+2023/08/09 20:05:49 ERROR hello
+```
+
+## Manual Log Prefixes
 ```go
 package main
 
