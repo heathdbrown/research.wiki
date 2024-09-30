@@ -3,6 +3,7 @@
 * [Cobra basics](#Cobra-basics)
 * [CLI with Standard library](#CLI-with-Standard-library)
 * [Cli with FlagSets command-line subcommands](#Cli-with-FlagSets-command-line-subcommands)
+* [Logging](#Logging)
 
 # Cli Apps
 - [Cobra, Viper, Structs](https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go)
@@ -128,6 +129,55 @@ Usage of bar:
   -level int
         level
 ```
+# Logging
+- https://www.delftstack.com/howto/go/golang-log-levels/#:~:text=go%20get%20%22github.com/Sirupsen/logrus%22.%20Logrus%20provides%20the%20seven%20log%20levels,%20which
+
+```go
+package main
+
+import (
+	"fmt"
+	"io/ioutil"
+	"log"
+	"os"
+)
+
+var (
+	Warning_Level *log.Logger
+	Info_Level    *log.Logger
+	Debug_Level   *log.Logger
+	Error_Level   *log.Logger
+)
+
+func init() {
+	file, err := os.OpenFile("Demo_logs.txt", os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0666)
+	if err != nil {
+		log.Fatal(err)
+	}
+
+	Info_Level = log.New(file, "INFO: ", log.Ldate|log.Ltime|log.Lshortfile)
+	Warning_Level = log.New(file, "WARNING: ", log.Ldate|log.Ltime|log.Lshortfile)
+	Debug_Level = log.New(file, "Debug: ", log.Ldate|log.Ltime|log.Lshortfile)
+	Error_Level = log.New(file, "ERROR: ", log.Ldate|log.Ltime|log.Lshortfile)
+}
+
+func main() {
+	Info_Level.Println("Loading the application.")
+	Info_Level.Println("Loading taking time.")
+	Warning_Level.Println("There is warning.")
+	Debug_Level.Println("Here is debugging information.")
+	Error_Level.Println("An Error Occured.")
+
+	// read the log file
+	data, err := ioutil.ReadFile("Demo_logs.txt")
+
+	if err != nil {
+		log.Panicf("failed reading data from file: %s", err)
+	}
+	fmt.Printf("\nThe file data is : %s", data)
+}
+```
+
 
 # Tools
 - [Json to Go Structs](https://mholt.github.io/json-to-go/)
