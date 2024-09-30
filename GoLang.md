@@ -1,3 +1,9 @@
+# Index
+* [Cli Apps](#Cli-Apps)
+* [Cobra basics](#Cobra-basics)
+* [CLI with Standard library](#CLI-with-Standard-library)
+* [Cli with FlagSets command-line subcommands](#Cli-with-FlagSets-command-line-subcommands)
+
 # Cli Apps
 - [Cobra, Viper, Structs](https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go)
 - [Golang Ultimate Config for golang apps](https://benchkram.de/blog/dev/ultimate-config-for-golang-apps)
@@ -57,7 +63,7 @@ packat summary
 textPtr: test, metricPtr: chars, uniquePtr: false
 ```
 
-## Cli with FlagSets (command-line subcommands)
+## Cli with FlagSets command line subcommands
 - https://gobyexample.com/command-line-subcommands
 
 ```go
