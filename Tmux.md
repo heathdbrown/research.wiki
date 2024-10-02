@@ -1,5 +1,16 @@
-# tmux_notes
+# tmux
 Notes on how tmux works and usage
+
+## tmux basics
+
+- `Ctrl+b %` - Split pane vertical
+- `Ctrl+b "` - Split pane horizontally
+- `Ctrl+b w` - List panes 
+- `Ctrl+b z` - Zoom into pane if split
+- `Ctrl+b x` - Close pane
+- `Ctrl+b PgUp` - Scroll up in the pane
+- `Ctrl+b PgDown` - Scroll down in the pane
+- `Ctrl+b ,` - Modify Window title
 
 ## tmux plugin manager (tpm)
 > https://github.com/tmux-plugins/tpm
@@ -45,8 +56,8 @@ Notes on how tmux works and usage
 
 ## pipe-pane for logging
 
-1.) `Ctrl+b :`
-2.) `pipe-pane -o 'cat >>~/output.#I-#P'
+1. `Ctrl+b :`
+2. `pipe-pane -o 'cat >>~/output.#I-#P'`
 
 ## enable mouse support
 
