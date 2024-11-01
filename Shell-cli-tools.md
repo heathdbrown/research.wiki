@@ -9,3 +9,4 @@
 - [zoxide](https://github.com/ajeetdsouza/zoxide)
 - [ripgrep](https://github.com/BurntSushi/ripgrep/tree/master)
 - [fzf](https://github.com/junegunn/fzf)
+- [anew](https://github.com/tomnomnom/anew)
