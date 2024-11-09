@@ -11,7 +11,8 @@
 * [Logging](#Logging)
   * [Standard Library slog](#Standard-Library-slog)
   * [Manual Log Prefixes](#Manual-Log-Prefixes)
-
+* [Tools](#Tools)
+* [References](#References)
 ***
 
 # Cli Apps
