@@ -88,7 +88,7 @@ cobra-cli add <subcommand> -p <parentsubcommand>
 
 ### Cobra with subcommands in different packages
 
-`tool lb diff`
+`tool lb`
 
 1. make the 'rootCmd' in root.go Exportable = 'RootCmd`
 2. create a folder for your package `mkdir lb`
@@ -139,6 +139,51 @@ cobra-cli add <subcommand> -p <parentsubcommand>
 ├── go.mod
 ├── go.sum
 ├── main.go
+```
+
+### Cobra with subcommands with subsubcommands in different packages
+
+There is a subtle difference in what was created beforehand, with just subcommand and then moving it to the new package layout and the steps with exporting etc. with this type of subsubcommand. The main difference being you only need to put the generated command in the package folder, update the package name, and attach the subcommand for your new command.
+
+`tool lb diff`
+
+```bash
+cobra-cli add diff -p lb
+```
+
+This outputs the 'diff' command under the `cmd/` folder, by default.
+
+Move this diff.go file under the 'lb' package and then edit the package name, and the exported subcommand.
+
+```go
+package lb
+
+import (
+	"fmt"
+
+	"github.com/spf13/cobra"
+)
+
+// diffCmd represents the diff command
+var diffCmd = &cobra.Command{
+	Use:   "diff",
+	Short: "A brief description of your command",
+	Long: `A longer description that spans multiple lines and likely contains examples
+and usage of using your command. For example:
+
+Cobra is a CLI library for Go that empowers applications.
+This application is a tool to generate the needed files
+to quickly create a Cobra application.`,
+	Run: func(cmd *cobra.Command, args []string) {
+		fmt.Println("diff called")
+	},
+}
+
+func init() {
+        // Attach to exported subcommand
+	LbCmd.AddCommand(diffCmd)
+}
+
 ```
 
 ## CLI with Standard library
