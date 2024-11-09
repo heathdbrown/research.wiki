@@ -84,13 +84,14 @@ cobra-cli add <subcommand> -p <parentsubcommand>
 
 `tool lb diff`
 
-1.) make the 'rootCmd' in root.go Exportable = 'RootCmd`
-2.) create a folder for your package `mkdir lb`
-3.) create the subcommand `cobra-cli add lb` = `cmd/lb.go`
-4.) move subcommand into package = `mkdir cmd/lb`
-5.) change the subcommand package name from `cmd` to `subcommand` or whatever you want the package to be called
-6.) Add the 'cmd' package as an import for the subcommand, Update the subcommand to be exportable and update the init function of the new subcommand to have the proper 'rootCmd'
+1. make the 'rootCmd' in root.go Exportable = 'RootCmd`
+2. create a folder for your package `mkdir lb`
+3. create the subcommand `cobra-cli add lb` = `cmd/lb.go`
+4. move subcommand into package = `mkdir cmd/lb`
+5. change the subcommand package name from `cmd` to `subcommand` or whatever you want the package to be called
+6. Add the 'cmd' package as an import for the subcommand, Update the subcommand to be exportable and update the init function of the new subcommand to have the proper 'rootCmd'
     ```go
+    // change package from cmd to lb
     package lb
 
     import (
@@ -99,7 +100,7 @@ cobra-cli add <subcommand> -p <parentsubcommand>
         "github.com/spf13/cobra"
     )
 
-    // lbCmd represents the lb command
+    // make the LbCmd exportable
     var LbCmd = &cobra.Command{
         	Use:   "lb",
 	        Short: "A brief description of your command",
@@ -115,6 +116,7 @@ cobra-cli add <subcommand> -p <parentsubcommand>
      }
 
     func init(){
+       // Use the exported and imported cmd/RootCmd and attach the subcommand LbCmd
        cmd.RootCmd.AddCommand(LbCmd)
     }
     ```
