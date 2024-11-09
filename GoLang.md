@@ -390,7 +390,7 @@ func main() {
 - https://snyk.io/advisor/packages/golang/popular
 - [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests)
 - [GoLang CLI API Wrapper](http://blog.hellonico.info/posts/golang/jquants/#using-the-library-from-an-external-program)
-- [Github Style Guide for CLI apps](https://primer.style/guides/introduction)
+- [Github Style Guide for CLI apps](https://github.com/cli-guidelines/cli-guidelines)
 - [Learning Go Book (code repos)](https://github.com/learning-go-book-2e/ch03)
 - [GoLang Best Practices](https://medium.com/@golangda/golang-quick-reference-top-20-best-coding-practices-c0cea6a43f20)
 - [Youtube Cobra Example from SkunkWorks](https://github.com/cloud-native-skunkworks/toolbox-cli-example/blob/main/cmd/net/ping.go)
