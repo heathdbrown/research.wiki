@@ -21,12 +21,116 @@ go build main.go
 ```
 
 ## Cobra basics
+
+The following steps will install cobra-cli which is a tool that will scaffold a cobra cli project by default.
+
 ```bash
-mkdir <too>
+go install github.com/spf13/cobra-cli@latest
+mkdir <tool>
 go mod init github.com/<user>/<tool>
 cobra-cli init
+# basics
 cobra-cli add <subcommand>
+# basic; subcommand in same folder cmd/
 cobra-cli add <subcommand> -p <parentsubcommand>
+```
+
+### Default cobra structure
+
+`tool -h`
+
+```bash
+# cobra-cli init
+├── cmd
+│   └── root.go
+├── go.mod
+├── go.sum
+├── LICENSE
+└── main.go
+```
+
+### Cobra subcommand structure
+
+`tool subcommand`
+
+```bash
+# cobra-cli add subcommand
+├── cmd
+│   ├── root.go
+│   └── subcommand.go
+├── go.mod
+├── go.sum
+├── LICENSE
+└── main.go
+```
+
+### Cobra subcommand tied to parent command
+
+`tool subcommand subsubcommand`
+
+```bash
+# cobra-cli add subsubcommand -p subcommand
+├── cmd
+│   ├── root.go
+│   ├── subcommand.go
+│   └── subsubcommand.go
+├── go.mod
+├── go.sum
+├── LICENSE
+└── main.go
+```
+
+### Cobra with subcommands in different packages
+
+`tool lb diff`
+
+1.) make the 'rootCmd' in root.go Exportable = 'RootCmd`
+2.) create a folder for your package `mkdir lb`
+3.) create the subcommand `cobra-cli add lb` = `cmd/lb.go`
+4.) move subcommand into package = `mkdir cmd/lb`
+5.) change the subcommand package name from `cmd` to `subcommand` or whatever you want the package to be called
+6.) Add the 'cmd' package as an import for the subcommand, Update the subcommand to be exportable and update the init function of the new subcommand to have the proper 'rootCmd'
+    ```go
+    package lb
+
+    import (
+        // Add cmd package import
+        "github.com/<tool>/cmd"
+        "github.com/spf13/cobra"
+    )
+
+    // lbCmd represents the lb command
+    var LbCmd = &cobra.Command{
+        	Use:   "lb",
+	        Short: "A brief description of your command",
+	        Long: `A longer description that spans multiple lines and likely contains examples
+                and usage of using your command. For example:
+
+                Cobra is a CLI library for Go that empowers applications.
+                This application is a tool to generate the needed files
+                to quickly create a Cobra application.`,
+        	Run: func(cmd *cobra.Command, args []string) {
+	        	fmt.Println("lb called")
+        	},
+     }
+
+    func init(){
+       cmd.RootCmd.AddCommand(LbCmd)
+    }
+    ```
+
+```bash
+├── cmd
+│   ├── lb
+│   │   ├── diff.go
+│   │   └── lb.go
+│   ├── root.go
+│   ├── switch
+│   │   └── switch.go
+│   └── version.go
+├── go.mod
+├── go.sum
+├── main.go
 ```
 
 ## CLI with Standard library
