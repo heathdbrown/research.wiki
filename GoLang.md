@@ -404,3 +404,4 @@ func main() {
 - [Idiomatic Go tells a Story - Kaylyn Gibilterra](https://www.youtube.com/watch?v=iiIL3LbAFWk)
 - [Effective Go](https://go.dev/doc/effective_go)
 - [Go Code Review Comments](https://go.dev/wiki/CodeReviewComments)
+- [Build Interactive CLI App with Go Cabra Promptui](https://divrhino.com/articles/build-interactive-cli-app-with-go-cobra-promptui/)
