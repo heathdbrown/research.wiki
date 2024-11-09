@@ -242,3 +242,6 @@ func main() {
 - [Grafana Web Services Overview](https://grafana.com/blog/2024/02/09/how-i-write-http-services-in-go-after-13-years/)
 - [Awesome Go list of Go libraries](https://github.com/avelino/awesome-go)
 - [GoLang with Pipes](https://zetcode.com/golang/pipe/)
+- [Idiomatic Go tells a Story - Kaylyn Gibilterra](https://www.youtube.com/watch?v=iiIL3LbAFWk)
+- [Effective Go](https://go.dev/doc/effective_go)
+- [Go Code Review Comments](https://go.dev/wiki/CodeReviewComments)
