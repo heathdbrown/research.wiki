@@ -5,6 +5,7 @@
         * [Cobra subcommand structure](#Cobra-subcommand-structure)
         * [Cobra subcommand tied to parent command](#Cobra-subcommand-tied-to-parent-command)
         * [Cobra with subcommands in different packages](#Cobra-with-subcommands-in-different-packages)
+        * [Cobra with subcommands with subsubcommands in different packages](#Cobra-with-subcommands-with-subsubcommands-in-different-packages)
     * [CLI with Standard library](#CLI-with-Standard-library)
     * [Cli with FlagSets command-line subcommands](#Cli-with-FlagSets-command-line-subcommands)
 * [Logging](#Logging)
