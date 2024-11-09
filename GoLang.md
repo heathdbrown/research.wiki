@@ -5,11 +5,13 @@
         * [Cobra subcommand structure](#Cobra-subcommand-structure)
         * [Cobra subcommand tied to parent command](#Cobra-subcommand-tied-to-parent-command)
         * [Cobra with subcommands in different packages](#Cobra-with-subcommands-in-different-packages)
-* [CLI with Standard library](#CLI-with-Standard-library)
-* [Cli with FlagSets command-line subcommands](#Cli-with-FlagSets-command-line-subcommands)
+    * [CLI with Standard library](#CLI-with-Standard-library)
+    * [Cli with FlagSets command-line subcommands](#Cli-with-FlagSets-command-line-subcommands)
 * [Logging](#Logging)
   * [Standard Library slog](#Standard-Library-slog)
   * [Manual Log Prefixes](#Manual-Log-Prefixes)
+
+***
 
 # Cli Apps
 - [Cobra, Viper, Structs](https://github.com/benchkram/cli-utils/blob/main/base/cli/cmd_root.go)
