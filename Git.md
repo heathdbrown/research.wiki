@@ -9,6 +9,13 @@ sudo apt update
 sudo apt install git
 ```
 
+## Git basics
+
+### Git branch rename
+```bash
+git branch -m master main
+```
+
 ## Git Credential Manager
 
 ```bash
