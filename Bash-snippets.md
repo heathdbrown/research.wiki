@@ -220,3 +220,6 @@ function wgetspider {
 ```bash
 cat '^---' $1.log | awk '{print $NF}' | sort | uniq > urls.txt
 ```
+
+# Reference
+- https://github.com/trimstray/the-book-of-secret-knowledge?tab=readme-ov-file#shell-one-liners-toc
