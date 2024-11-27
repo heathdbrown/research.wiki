@@ -2,6 +2,16 @@
 - [shellexplained](https://explainshell.com/)
 - [Talk Python to Me - Ep 392 - Data Science from CLI](https://talkpython.fm/episodes/show/392/data-science-from-the-command-line)
 
+# curl
+
+```bash
+curl -Iks https://www.google.com
+```
+
+* `-I` - show response headers only
+* `-k` - insecure connection when using ssl
+* `-s` - silent mode (not display body)
+
 # Generic Snippets
 - Using ping with `&&` and `||` for an action afterwards based on positive or negative.
 
