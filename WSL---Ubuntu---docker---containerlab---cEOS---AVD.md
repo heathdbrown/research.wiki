@@ -29,6 +29,22 @@ Removed a bad route
 found by ip route | grep linkdown
 sudo ip route del 172.100.100.0/24 dev br-2bd738ba2caf
 ```
+* client issues with creating lacp interfaces
+```
+bash host_l3_config/l3_build.sh
+
+[INFO] Configuring clab-avdirb-client1
+client1
+vconfig: ioctl error for add: No such device
+ifconfig: SIOCSIFADDR: No such device
+ip: ioctl 0x8913 failed: No such device
+ip: can't find device 'team0.110'
+ifconfig: team0.110: error fetching interface information: Device not found
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         172.100.100.1   0.0.0.0         UG    0      0        0 eth0
+172.100.100.0   0.0.0.0         255.255.255.0   U     0      0        0 eth0
+```
 
 # references
 * https://arista-netdevops-community.github.io/avd-cEOS-Lab/install/
