@@ -1,0 +1,31 @@
+# prerequisites for ansible
+I use pipx and uv on various hosts
+
+source ~/.local/pipx/venvs/ansible/bin/activate
+python -m pip install pyavd anta cvprac netaddr treelib jsonschema
+
+it complained about ansible version
+
+python -m pip install ansible --upgrade
+
+# issues
+* Debian and cEOS BGP peer group would stop BGP from listening on IPv4
+```
+netstat -pant | grep 179
+```
+* Debian and cEOS MLAG stays in inactive state
+* Ubuntu
+```
+TASK [arista.avd.eos_config_deploy_eapi : Replace configuration with intended configuration] *********************************************************************************************************************************************************************************
+fatal: [DC1_LEAF1A]: FAILED! => changed=false
+  module_stderr: 'Could not connect to https://172.100.100.4:443/command-api: [Errno 113] No route to host'
+  module_stdout: ''
+  msg: |-
+    MODULE FAILURE
+    See stdout/stderr for the exact error
+```
+
+
+# references
+* https://arista-netdevops-community.github.io/avd-cEOS-Lab/install/
+* https://blog.andreasm.io/2024/08/22/arista-cloudvision-and-avd-using-containerlab/
