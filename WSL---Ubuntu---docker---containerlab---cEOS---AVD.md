@@ -9,12 +9,16 @@ it complained about ansible version
 python -m pip install ansible --upgrade
 
 # issues
+## Debian Issues
 * Debian and cEOS BGP peer group would stop BGP from listening on IPv4
 ```
 netstat -pant | grep 179
 ```
 * Debian and cEOS MLAG stays in inactive state
-* Ubuntu
+
+Fixed: by moving to Ubuntu
+
+## Ubuntu Issues
 ```
 TASK [arista.avd.eos_config_deploy_eapi : Replace configuration with intended configuration] *********************************************************************************************************************************************************************************
 fatal: [DC1_LEAF1A]: FAILED! => changed=false
@@ -24,12 +28,12 @@ fatal: [DC1_LEAF1A]: FAILED! => changed=false
     MODULE FAILURE
     See stdout/stderr for the exact error
 ```
-Removed a bad route
+### Removed a bad route
 ```
 found by ip route | grep linkdown
 sudo ip route del 172.100.100.0/24 dev br-2bd738ba2caf
 ```
-* client issues with creating lacp interfaces
+### client issues with creating lacp interfaces
 ```
 bash host_l3_config/l3_build.sh
 
