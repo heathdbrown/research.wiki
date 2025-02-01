@@ -89,6 +89,8 @@ tcp        0      0 10.255.252.0:52358      10.255.252.1:4432       ESTABLISHED 
 tcp        0  19536 10.255.252.0:4432       10.255.252.1:52000      ESTABLISHED -
 ```
 
+Fix or workaound configured MLAG L2 first then run automation.
+
 # references
 * https://arista-netdevops-community.github.io/avd-cEOS-Lab/install/
 * https://blog.andreasm.io/2024/08/22/arista-cloudvision-and-avd-using-containerlab/
