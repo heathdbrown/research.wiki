@@ -49,6 +49,45 @@ Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 0.0.0.0         172.100.100.1   0.0.0.0         UG    0      0        0 eth0
 172.100.100.0   0.0.0.0         255.255.255.0   U     0      0        0 eth0
 ```
+tried adding openrc for the rc-update command but this did not work
+
+### Arista MLAG not coming up
+
+```
+DC1_LEAF1A#show mlag
+MLAG Configuration:
+domain-id                          :           DC1_LEAF1
+local-interface                    :            Vlan4094
+peer-address                       :        10.255.252.1
+peer-link                          :       Port-Channel3
+hb-peer-address                    :             0.0.0.0
+peer-config                        :
+
+MLAG Status:
+state                              :            Inactive
+negotiation status                 :          Connecting
+peer-link status                   :                  Up
+local-int status                   :                  Up
+system-id                          :   00:00:00:00:00:00
+dual-primary detection             :            Disabled
+dual-primary interface errdisabled :               False
+
+MLAG Ports:
+Disabled                           :                   2
+Configured                         :                   0
+Inactive                           :                   0
+Active-partial                     :                   0
+Active-full                        :                   0
+```
+
+Peers see each other via netstat
+```
+[admin@DC1-LEAF1A ~]$ netstat -pantu | grep 10.255
+(Not all processes could be identified, non-owned process info
+ will not be shown, you would have to be root to see it all.)
+tcp        0      0 10.255.252.0:52358      10.255.252.1:4432       ESTABLISHED -
+tcp        0  19536 10.255.252.0:4432       10.255.252.1:52000      ESTABLISHED -
+```
 
 # references
 * https://arista-netdevops-community.github.io/avd-cEOS-Lab/install/
