@@ -95,5 +95,23 @@ exec: show ns ip
 Done
 ```
 
+### WSL Docker no systemd
+
+```
+sudo service docker start
+```
+
+### WSL Docker systemd
+* Enable Systemd
+```
+# vim /etc/wsl.conf
+[boot]
+systemd=true
+reboot
+
+sudo systemctl enable docker.service
+sudo systemctl start docker.service
+```
+
 # References
 - https://docs.docker.com/storage/volumes/
