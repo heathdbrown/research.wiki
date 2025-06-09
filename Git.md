@@ -90,3 +90,4 @@ References
 - [So You Think You Know Git - FOSDEM 2024 Scott Chacon](https://www.youtube.com/watch?v=aolI_Rz0ZqY)
 - [Git Worktree - OpenSource.com](https://opensource.com/article/21/4/git-worktree#:~:text=A%20Git%20worktree%20is%20a,and%20on%20a%20different%20branch.)
 - [Git Worktrees - Mtklad 2024-07-25](https://matklad.github.io/2024/07/25/git-worktrees.html)
+- [Git Worktree Best Practices and Tools - ChristopherA - 2024-02-06](https://gist.github.com/ChristopherA/4643b2f5e024578606b9cd5d2e6815cc)
