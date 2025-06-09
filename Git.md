@@ -89,3 +89,4 @@ git config --global commit.template ~/.gitmessage.txt
 References
 - [So You Think You Know Git - FOSDEM 2024 Scott Chacon](https://www.youtube.com/watch?v=aolI_Rz0ZqY)
 - [Git Worktree - OpenSource.com](https://opensource.com/article/21/4/git-worktree#:~:text=A%20Git%20worktree%20is%20a,and%20on%20a%20different%20branch.)
+- [Git Worktrees - Mtklad 2024-07-25](https://matklad.github.io/2024/07/25/git-worktrees.html)
