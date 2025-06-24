@@ -292,3 +292,4 @@ def bfs(self):
 - [Introduction to Algorithms by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest](https://www.goodreads.com/book/show/6752187-introduction-to-algorithms)
 - [The Algorithm Design Manual by Steven Skiena](https://www.goodreads.com/book/show/425208.The_Algorithm_Design_Manual)
 - [Reddit List of Algo books](https://www.reddit.com/r/algorithms/comments/i8qb3k/good_books_learning_about_algorithms_from_very/)
+- [TheAlgorithms on Github.com](https://github.com/TheAlgorithms)
